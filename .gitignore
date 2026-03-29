@@ -131,3 +131,4 @@ dmypy.json
 
 venv313/
 app/__pycache__
+/.vscode

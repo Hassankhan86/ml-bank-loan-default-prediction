@@ -3,8 +3,8 @@ import streamlit as st
 from prediction_helper import predict
 
 # Set the page configuration and title
-st.set_page_config(page_title="Credit Risk Modelling", page_icon="📊")
-st.title("Credit Risk Modelling")
+st.set_page_config(page_title="Bank Load Default Prediction", page_icon="📊")
+st.title("Bank Load Default Prediction")
 
 # Create rows of three columns each
 row1 = st.columns(3)

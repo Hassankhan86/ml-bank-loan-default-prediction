@@ -1,4 +1,4 @@
-# 📊 Credit Risk Prediction – Machine Learning Classification Project
+# 📊 Bank Load Default Prediction – Machine Learning Classification Project
 
 ## 📌 Project Overview
 
@@ -21,7 +21,7 @@ Follow these steps to run the project locally:
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/Hassankhan86/ml-bank-loan-default-prediction.git
 cd your-repo
 ```
 
@@ -41,10 +41,12 @@ pip install -r requirements.txt
 ### 4️⃣ Run the Streamlit app
 
 ```bash
-streamlit run app.py
+streamlit run app.py or python -m streamlit run app\main.py
 ```
-
-
+## Web App Screenshot
+![web-ss-1.png](web-ss-1.png)
+### After Prediction
+![alt text](web-ss-2.png)
 ---
 ## 📂 Dataset Description
 The dataset is a merged dataset of three sources using customer_id:
